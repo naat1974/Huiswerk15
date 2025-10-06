@@ -1,0 +1,60 @@
+header {
+    background-color: green;
+    margin: 20px;
+    padding: 10px;
+    }
+
+body {
+    background-color: gray;
+    font-family: 'Yellowtail ',cursive;
+    text-align: center;
+    display: block;
+    padding: 5px;
+    }
+
+table {
+    display:inline-block;
+    background-color: beige;
+    border-collapse: collapse;
+    height: 300px;
+    margin: 20px;
+    padding: 5px;
+    }
+
+td, th {
+    padding: 5px 5px 5px 5px;
+    margin: 100px;
+     }
+
+a:hover {
+    color: black;
+    background-color: lightblue;
+    font-size: 20px;
+    text-decoration: underline;
+    padding: 5px;
+    }
+
+p {
+    background-color: beige;
+    font-family: 'Yellowtail ',cursive;
+    text-align: center;
+    margin: 10px 20px 10px 20px;
+    padding: 5px;
+    }
+
+ul {
+    list-style-type: none; 
+    padding: 0; 
+   }
+
+li {
+    display: inline;
+    margin-right: 20px; 
+    padding: 5px;
+    }
+
+footer{
+    background-color: green;
+    margin: 20px;
+    padding: 5px;
+   }   

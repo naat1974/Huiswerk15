@@ -1,0 +1,78 @@
+header {
+    background-color: green;
+    margin: 20px;
+    padding: 10px;
+    }
+
+body {
+    background-color: gray;
+    font-family: 'Yellowtail ',cursive;
+    text-align: center;
+    height: 200px;
+    padding: 5px;
+    }
+
+a:hover{
+    color: black;
+    font-family: 'Yellowtail ',cursive;
+    background-color: lightblue;
+    font-size: 20px;
+    text-decoration: underline;
+    padding: 5px;
+    }
+
+p {
+    background-color: beige;
+    font-family: 'Yellowtail ',cursive;
+    text-align: center;
+    margin: 10px 20px 10px 20px;
+    padding: 5px;
+    }
+
+ul {
+    list-style-type: none; 
+    padding: 0; 
+   }
+
+li {
+    display: inline;
+    margin-right: 20px; 
+    padding: 5px;
+    }
+
+input[type="text"], input[type="email"], textarea, select, button{
+    display: block;
+    text-align: center;
+    margin: auto;
+    width: 200px;
+    box-sizing: border-box;
+    border-radius: 10px; box-shadow: inset 2px 2px 5px grey;
+    }
+
+textarea {
+    height: 100px;
+    background-color: beige;
+    padding: 5px 5px 5px 5px;
+    border-radius: 4px; box-shadow: inset 2px 2px 5px grey;
+    }
+
+button:active{
+    background-color: lightgreen;
+    color: beige;
+    border-radius: 8px;
+    box-shadow: inset 2px 2px 5px green;
+}
+
+button:active {
+    background-color: darkgreen; 
+    font-family: 'Yellowtail ',cursive;
+    color: white; 
+    border-radius: 4px; 
+    box-shadow: inset 2px 2px 5px blue; 
+}
+
+footer{
+    background-color: green;
+    margin: 20px;
+    padding: 5px;
+}
